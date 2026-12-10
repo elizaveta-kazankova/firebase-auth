@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    @apply bg-background-primary text-text-primary;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .form-control {
+    @apply h-12 w-full rounded-lg border border-transparent bg-background-primary px-4 text-base transition-colors;
+  }
+
+  .form-control::placeholder {
+    @apply text-text-secondary;
+  }
+
+  .form-control:focus {
+    @apply border-brand-primary outline-none;
+  }
+}
