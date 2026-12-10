@@ -18,7 +18,7 @@
         "name": "next"
       }
     ],
-    "types": ["node"],
+    "types": ["node", "jest", "@testing-library/jest-dom"],
     "baseUrl": ".",
     "paths": {
       "@app/account/features/login": ["libs/account/features/login/src/index.ts"],
